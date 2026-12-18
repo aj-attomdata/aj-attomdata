@@ -1,9 +1,11 @@
+<p>
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/neighborhood-mobile.svg">
   <img width="100%" src="./assets/neighborhood.svg" alt="Anthony Johnson · AI Automation Engineer at ATTOM">
 </picture>
+</p>
 
-I build AI tools at [ATTOM](https://www.attomdata.com/) to help people work through documents and take action across systems. My favorite part of the job is figuring out where automation should stop and ask a person.
+I build AI tools at [ATTOM](https://www.attomdata.com/) to help people work through documents and take action across systems. One question guides my work — when should the system act, and when should it ask a person?
 
 ### How I approach automation
 
@@ -12,7 +14,7 @@ I build AI tools at [ATTOM](https://www.attomdata.com/) to help people work thro
 - **Evaluation** — Turn ambiguous cases and mistakes into tests for the next release.
 
 <details>
-<summary><strong>What happens when two records disagree?</strong></summary>
+<summary><strong>When records disagree</strong></summary>
 
 Imagine a property report lists 2,100 square feet and a second record lists 1,850. Before choosing a value, I’d check what each number measures.
 
@@ -22,4 +24,4 @@ If one source reports total building area and the other reports living area, bot
 
 ---
 
-**Explore** &nbsp; [ATTOM Property Data API](https://www.attomdata.com/solutions/delivery/property-data-api/) &nbsp; · &nbsp; [My personal GitHub](https://github.com/AJ-EthereaLogic-ai)
+[ATTOM API](https://www.attomdata.com/solutions/delivery/property-data-api/) &nbsp; · &nbsp; [Personal GitHub](https://github.com/AJ-EthereaLogic-ai)
