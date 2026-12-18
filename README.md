@@ -5,20 +5,20 @@
 </picture>
 </p>
 
-I build AI tools at [ATTOM](https://www.attomdata.com/) to help people work through documents and take action across systems. One question guides my work — when should the system act, and when should it ask a person?
+At [ATTOM](https://www.attomdata.com/), I build AI tools that help teams review documents and automate routine tasks across systems. I design each workflow around a question — when can the tool act on its own, and when should it ask for human review?
 
 ### How I approach automation
 
-- **Document review** — Pair each finding with the passage that supports it so a reviewer can check it in context.
-- **API integration** — Turn a request into a specific action, check permissions, and confirm what changed.
-- **Evaluation** — Turn ambiguous cases and mistakes into tests for the next release.
+- **Document review** — I link each finding to the passage that supports it.
+- **API integration** — I check permissions before an action and verify the result afterward.
+- **Evaluation** — I turn mistakes and ambiguous cases into tests for the next release.
 
 <details>
-<summary><strong>When records disagree</strong></summary>
+<summary><strong>When property records disagree</strong></summary>
 
-Imagine a property report lists 2,100 square feet and a second record lists 1,850. Before choosing a value, I’d check what each number measures.
+Imagine two records show different square footage for the same home. I’d first check what each source measures. One might report total building area while the other reports living area. Both could be right.
 
-If one source reports total building area and the other reports living area, both can be right. I’d keep the labels and sources together. If both claim to measure living area on the same date, I’d flag the discrepancy for review and leave the original values intact.
+If both sources report living area for the same date, I’d keep the original values and flag the difference for review.
 
 </details>
 
