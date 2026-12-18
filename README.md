@@ -5,23 +5,15 @@
 </picture>
 </p>
 
-At [ATTOM](https://www.attomdata.com/), I build AI tools that help teams review documents and automate routine tasks across systems. I design each workflow around a question — when can the tool act on its own, and when should it ask for human review?
+At [ATTOM](https://www.attomdata.com/), I partner with teams across the business to understand how work gets done and turn manual processes into reliable software. Depending on the problem, that means AI, traditional automation, or simply clarifying the process before writing code.
 
-### How I approach automation
+### What I work on
 
-- **Document review** — I link each finding to the passage that supports it.
-- **API integration** — I check permissions before an action and verify the result afterward.
-- **Evaluation** — I turn mistakes and ambiguous cases into tests for the next release.
-
-<details>
-<summary><strong>When property records disagree</strong></summary>
-
-Imagine two records show different square footage for the same home. I’d first check what each source measures. One might report total building area while the other reports living area. Both could be right.
-
-If both sources report living area for the same date, I’d keep the original values and flag the difference for review.
-
-</details>
+- **Discovery first:** Mapping real workflows with stakeholders across departments before committing to a build.
+- **Tools and integrations:** Building internal assistants, reusable workflow skills, API integrations, and review interfaces connected to existing systems.
+- **Traceability and guardrails:** Tying outputs back to source records, setting clear checkpoints for human review, and building to security and governance standards.
+- **Evaluation and enablement:** Turning edge cases into repeatable tests and helping teams adopt AI tooling effectively.
 
 ---
 
-[ATTOM API](https://www.attomdata.com/solutions/delivery/property-data-api/) &nbsp; · &nbsp; [Personal GitHub](https://github.com/AJ-EthereaLogic-ai)
+[ATTOM Property Data API](https://www.attomdata.com/solutions/delivery/property-data-api/) &nbsp; · &nbsp; [Personal GitHub](https://github.com/AJ-EthereaLogic-ai)
