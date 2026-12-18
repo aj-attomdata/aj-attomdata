@@ -1,7 +1,7 @@
 <p>
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/neighborhood-mobile.svg">
-  <img width="100%" src="./assets/neighborhood.svg" alt="Anthony Johnson · AI Automation Engineer at ATTOM">
+  <source media="(max-width: 600px)" srcset="./assets/attom-neighborhood-mobile.svg">
+  <img width="100%" src="./assets/attom-neighborhood.svg" alt="Anthony Johnson · AI Automation Engineer at ATTOM">
 </picture>
 </p>
 
